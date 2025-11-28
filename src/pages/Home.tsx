@@ -8,10 +8,9 @@ export default function Home(){
 
     const getEnglish = (nm:string) => {
         for(let i = 0;i < 1025;i ++){
-            if(pokemon[i].name_ja == nm){
+            if(nm == pokemon[i].name_ja){
                 setAnswer(pokemon[i].name_en);
-                break;
-            }else if(i = 2024){
+            }else if(i == 2024){
                 setAnswer("このポケモンは見つかりませんでした");
             }
         }
